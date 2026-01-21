@@ -37,7 +37,7 @@ public string? Make
         public decimal Price { get; set; }
         public Engine? Engine { get; set; }
 
-        public void Report()
+        public virtual void Report()
         {
             Console.WriteLine($"Car Details: {Year} {Make} {Model}, Color: {Color}, Price: ${Price}");
             if (Engine != null)

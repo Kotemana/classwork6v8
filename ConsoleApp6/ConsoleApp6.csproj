@@ -11,4 +11,10 @@
     <ProjectReference Include="..\ClassLibrary1\Mechanoids.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Names.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
